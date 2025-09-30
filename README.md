@@ -48,6 +48,12 @@ saliendo...
 📦 ArbolBinarioJava
 ┣ 📜 Main.java
 ┣ 📜 README.md
+┗ 📂 imagenes
+┣ 📜 menu.png
+┣ 📜 insertar.png
+┣ 📜 inorden.png
+┣ 📜 buscar.png
+┗ 📜 salida.png
 
 ---
 
